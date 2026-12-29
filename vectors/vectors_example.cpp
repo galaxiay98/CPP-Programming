@@ -99,6 +99,7 @@ int main() {
     cout << '\n';
 
     vector<int> a = {3, 6, 9, 12};
+    // it is reverse iterator
     for (auto it = a.rbegin(); it != a.rend(); it++){
         cout << *it << ' ';
     }
