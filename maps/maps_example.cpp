@@ -33,10 +33,12 @@ int main(){
     cout << f.size();
     cout << '\n';
 
+    //return 1 if value exists
     cout << f.count(5) << '\n';
 
     cout << f.at(6) << '\n';
 
+    //does not overwrite existing key
     f.insert({4,5});
     f.insert({2,7});
     f.insert({5,7});
@@ -45,6 +47,7 @@ int main(){
         cout << a << ' ' << b << '\n';
     }
 
+    //overwrites
     f[2] = 9;
     for (auto [a , b] : f){
         cout << a << ' ' << b << '\n';

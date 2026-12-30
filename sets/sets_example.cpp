@@ -25,7 +25,7 @@ int main(){
     cout << s.count(8) << '\n';
 
     //end() represents the position after the last element.
-    //find(4) searches for the value 4.
+    //find(4) searches for the value 4 and returns an iterator.
 
     if (s.find(4) != s.end()){
         cout << "Found";
